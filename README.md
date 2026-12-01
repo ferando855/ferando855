@@ -1,8 +1,8 @@
 ### Hey, I'm Fernando 👋
 
-I build software that turns messy, bureaucratic, PDF-heavy real-world data into things normal humans (and AI agents) can actually use.
+Builder from Chile 🇨🇱 — I make software that turns messy, bureaucratic, PDF-heavy real-world data into things normal humans (and AI agents) can actually use.
 
-Most of my days live somewhere between **Python, TypeScript, PostgreSQL, OCR pipelines, and local LLMs** running on a Mac Studio — mostly because paying cloud API prices to parse 400-page court filings hurts my soul.
+Most of my days live somewhere between **Python, TypeScript, PostgreSQL, OCR pipelines, and local LLMs** running on a Mac Studio.
 
 ---
 
@@ -21,18 +21,18 @@ Most of my days live somewhere between **Python, TypeScript, PostgreSQL, OCR pip
 |---|---|
 | **Languages** | `Python` · `TypeScript` · `SQL` · `R` · `Rust` |
 | **Web & Data** | `Next.js` · `React` · `Node.js` · `PostgreSQL` · `Supabase` · `Redis` · `Zod` · `Playwright` |
-| **AI & Local Inference** | `oMLX` / `LM Studio` (Mac Studio) · `OpenAI` · `Anthropic` · `OCR` · `RAG` · `Structured Outputs` |
+| **AI & Local Inference** | `oMLX` (Mac Studio) · `OpenAI` · `Anthropic` · `OCR` · `RAG` · `Structured Outputs` |
 | **Shipping & QA** | `Vercel` · `GitHub Actions` · `Docker` · `Vitest` · `pytest` · `Sentry` · `PostHog` |
-| **Daily AI Crew** | **Opus 5.5** · **Astra 6.2** · **4 Neon** *(orchestrated daily, with tests & code review as the quality gate)* |
+| **Daily AI Crew** | **Opus 5.5** · **Astra 6.2** · **4 Neon** |
 
 ---
 
 ### Side quests
 
 - Running local-first inference on Apple Silicon (`oMLX`) with cloud fallbacks when local models get confused
+- Multi-agent AI research experiments (mostly trying to falsify our own hypotheses before celebrating)
 - Occasional bug hunting on **HackerOne**
 - Won an **OpenAI** technical activation by hunting down a Codex easter egg
-- Packaging a couple of my private Python patterns into clean open-source tools (`doc-reconcile`, `local-first-cascade`)
 
 ---
 
