@@ -22,7 +22,7 @@ Most of my days live somewhere between **Python, TypeScript, PostgreSQL, OCR pip
 | **Languages** | `Python` · `TypeScript` · `SQL` · `R` · `Rust` |
 | **Web & Data** | `Next.js` · `React` · `Node.js` · `PostgreSQL` · `Supabase` · `Redis` · `Zod` · `Playwright` |
 | **AI & Local Inference** | `oMLX` (Mac Studio) · `OpenAI` · `Anthropic` · `OCR` · `RAG` · `Structured Outputs` |
-| **Shipping & QA** | `Vercel` · `GitHub Actions` · `Docker` · `Vitest` · `pytest` · `Sentry` · `PostHog` |
+| **Shipping & QA** | `Vercel` · `Cloudflare` · `GitHub Actions` · `Docker` · `Vitest` · `pytest` · `Sentry` · `PostHog` |
 | **Daily AI Crew** | **Opus 5.5** · **Astra 6.2** · **4 Neon** |
 
 ---
